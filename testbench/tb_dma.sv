@@ -6,6 +6,9 @@ module dma_tb;
     logic [7:0] transfer_size;
     logic fifo_empty;
     logic fifo_rd_en;
+    logic [7:0] axi_data;
+    logic [7:0] axi_address;
+    logic axi_write_en;
     logic done;
 
 dma dut (
@@ -16,6 +19,9 @@ dma dut (
     .transfer_size(transfer_size),
     .fifo_empty(fifo_empty),
     .fifo_rd_en(fifo_rd_en),
+    .axi_data(axi_data),
+    .axi_address(axi_address),
+    .axi_write_en(axi_write_en),
     .done(done)
 
 );
